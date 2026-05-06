@@ -1,0 +1,19 @@
+{
+  "name": "cyber-threat-briefing",
+  "version": "1.0.0",
+  "description": "Weekly cyber threat briefing generator for corporate intranets. Ingests Simply Cyber newsletter, YouTube hot takes, and linked news articles.",
+  "scripts": {
+    "generate": "bun run src/index.ts",
+    "typecheck": "bun tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "cheerio": "^1.0.0",
+    "rss-parser": "^3.13.0",
+    "youtube-transcript": "^1.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
